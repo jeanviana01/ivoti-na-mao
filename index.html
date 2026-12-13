@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ivoti na Mão — Shopping online de Ivoti</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<button class="brand" data-action="home"><span class="brand-mark" aria-hidden="true">✿</span><span class="brand-name">Ivoti <em>na Mão</em></span></button>
+<button type="button" class="location" data-action="profile"><span class="pin" aria-hidden="true"></span><span class="location-copy"><small>ENTREGAR EM</small><strong id="delivery-address">Adicionar endereço</strong></span><span aria-hidden="true">⌄</span></button>
+<label class="search"><span>⌕</span><input id="search" placeholder="Buscar um produto ou loja" type="search" aria-label="Buscar lojas ou produtos"></label>
+<button class="nav favorite-nav" data-action="favorites">Favoritos</button>
+<button class="nav" data-action="orders">Meus pedidos</button>
+<button class="cart" data-action="cart" aria-label="Abrir carrinho"><span class="cart-icon" aria-hidden="true">🛒︎</span><b id="count">0</b></button>
+</div></header>
+<main class="wrap" id="main"></main>
+<footer class="shop-footer"><div class="wrap footer-inner"><div class="footer-identity"><strong>Ivoti na Mão</strong><small>Demonstração</small></div><nav class="policy-links" aria-label="Termos e políticas"><a href="termos.html#servico">Termos de serviço</a><a href="termos.html#uso">Termos de uso</a><a href="termos.html#seguranca">Segurança e privacidade</a><a href="termos.html#cookies">Cookies</a><button class="nav footer-panel" data-action="panel">Área da loja</button></nav></div></footer>
+<div class="cart-dock" id="cart-dock" hidden><button type="button" class="cart-dock-button" data-action="cart"><span>Ver carrinho</span><span id="cart-dock-summary"></span></button></div>
+<dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>
